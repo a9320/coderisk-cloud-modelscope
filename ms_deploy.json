@@ -1,0 +1,17 @@
+{
+  "sdk_type": "docker",
+  "port": 7860,
+  "resource_configuration": "platform/2v-cpu-16g-mem",
+  "environment_variables": [
+    {
+      "key": "DEEPSEEK_API_KEY",
+      "value": "",
+      "description": "DeepSeek V3 API Key（必填）"
+    },
+    {
+      "key": "CODERISK_API_KEY",
+      "value": "",
+      "description": "API 访问密钥（可选，有值时需在 Dashboard 输入）"
+    }
+  ]
+}
