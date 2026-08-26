@@ -1,0 +1,5 @@
+# 确保 shell 脚本始终用 LF 换行
+*.sh text eol=lf
+*.bash text eol=lf
+# Dockerfile 也用 LF
+Dockerfile* text eol=lf
